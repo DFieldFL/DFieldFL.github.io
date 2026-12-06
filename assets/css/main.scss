@@ -8,6 +8,15 @@
 	display:inline;
 }
 
+/* Embedded videos fill the text column at 16:9 */
+.post-content iframe[src*="youtube.com"],
+.post-content iframe[src*="youtube-nocookie.com"],
+.post-content iframe[src*="vimeo.com"] {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+}
+
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import
 	"syntax"
