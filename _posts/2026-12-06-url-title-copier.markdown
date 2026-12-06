@@ -11,6 +11,8 @@ So I built a small Chrome extension that does it in one click: the URL & Title C
 
 ## How it works
 
+![URL & Title Copier popup showing the page title, URL and Plain, Markdown and HTML copy buttons](/assets/images/2026-12-06-url-title-copier-popup.png)
+
 Click the extension icon and pick a format, or use a keyboard shortcut without opening anything:
 
 | Format | Result | Mac | Windows / Linux |
