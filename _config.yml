@@ -8,8 +8,7 @@ logo: false
 paginate: 15
 baseurl: ''
 domain_name: 'https://DFieldFL.com'
-google_analytics: 'UA-94071150-1'
-gems: [jekyll-paginate, jekyll-sitemap]
+plugins: [jekyll-paginate, jekyll-sitemap]
 
 # Details for the RSS feed generator
 url:            'https://DFieldFL.com'

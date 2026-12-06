@@ -872,7 +872,7 @@ body:not(.post-template) .post-title {
 }
 
 /* Break out larger images to be wider than the main text column
-   the class is applied with jQuery */
+   the class is applied in assets/js/index.js */
 .post-content .full-img {
     width: 126%;
     max-width: none;
