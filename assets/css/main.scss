@@ -17,6 +17,20 @@
 	aspect-ratio: 16 / 9;
 }
 
+/* Inline SVG icons (the X logo), sized and coloured like the icon fonts */
+.icon-svg {
+	width: 1em;
+	height: 1em;
+	fill: currentColor;
+	vertical-align: -0.125em;
+}
+
+.social .icon-svg {
+	width: 1.333em; /* matches Font Awesome's fa-lg */
+	height: 1.333em;
+	vertical-align: -0.25em;
+}
+
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import
 	"syntax"
