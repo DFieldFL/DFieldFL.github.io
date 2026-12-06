@@ -9,6 +9,7 @@ paginate: 15
 baseurl: ''
 domain_name: 'https://DFieldFL.com'
 plugins: [jekyll-paginate, jekyll-sitemap]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]
 
 # Details for the RSS feed generator
 url:            'https://DFieldFL.com'
