@@ -29,7 +29,7 @@ bundle exec jekyll serve   # http://localhost:4000
 
 ## Publishing
 
-Make changes on a branch and open a pull request against `master`. Merge to `master`. GitHub Pages rebuilds the site within a minute or two; check the **Actions** tab if a change doesn't appear.
+Make changes on a branch and open a pull request against `main`. Merge to `main`. GitHub Pages rebuilds the site within a minute or two; check the **Actions** tab if a change doesn't appear.
 
 - Custom domain: `CNAME`, served through Cloudflare (which also provides the site's analytics).
 - Site settings: `_config.yml`. Page templates: `_layouts/` and `_includes/`. Styles: `assets/css/`.
